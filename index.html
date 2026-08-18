@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#761f2b" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <meta name="format-detection" content="telephone=no" />
+    <meta name="description" content="呱呱志豪送给呱呱艺凡的七夕限定呱呱乐" />
+    <title>呱呱乐 · 七夕限定</title>
+    <link rel="icon" href="assets/guagua-stamp.svg?v=5" type="image/svg+xml" />
+    <link rel="stylesheet" href="styles.css?v=7" />
+  </head>
+  <body>
+    <canvas class="confetti" id="confetti" aria-hidden="true"></canvas>
+
+    <main class="stage">
+      <section class="ticket" aria-labelledby="ticket-title">
+        <div class="ticket__edge ticket__edge--left" aria-hidden="true"></div>
+        <div class="ticket__edge ticket__edge--right" aria-hidden="true"></div>
+
+        <header class="ticket__header">
+          <img class="ticket__stamp" src="assets/guagua-stamp.svg?v=5" alt="双呱印章与七夕鹊桥" />
+          <div class="ticket__heading">
+            <p class="ticket__eyebrow">2026 · 七夕鹊桥限定</p>
+            <h1 id="ticket-title">呱呱乐</h1>
+            <p class="ticket__subtitle">给艺凡的七夕心意 · 张张有奖</p>
+          </div>
+          <div class="ticket__serial" aria-label="票券编号">
+            <span>NO.</span>
+            <strong>0819-QX520</strong>
+          </div>
+        </header>
+
+        <div class="ticket__rule" aria-hidden="true">
+          <span></span><b>THE MAGPIE BRIDGE IS OPEN</b><span></span>
+        </div>
+
+        <div class="qixi-dedication">
+          <span aria-hidden="true"></span>
+          <p>今夕鹊桥相见，三份心意只给艺凡</p>
+          <span aria-hidden="true"></span>
+        </div>
+
+        <section class="prize-list" aria-label="刮奖区">
+          <article class="prize" data-slot="0">
+            <div class="prize__number">✦</div>
+            <div class="prize__content">
+              <p class="prize__waiting">七夕心意签</p>
+            </div>
+            <canvas class="scratch-surface" tabindex="0" role="button" aria-label="刮开一张七夕心意签，按回车键可揭晓"></canvas>
+          </article>
+
+          <article class="prize" data-slot="1">
+            <div class="prize__number">✦</div>
+            <div class="prize__content">
+              <p class="prize__waiting">七夕心意签</p>
+            </div>
+            <canvas class="scratch-surface" tabindex="0" role="button" aria-label="刮开一张七夕心意签，按回车键可揭晓"></canvas>
+          </article>
+
+          <article class="prize" data-slot="2">
+            <div class="prize__number">✦</div>
+            <div class="prize__content">
+              <p class="prize__waiting">七夕心意签</p>
+            </div>
+            <canvas class="scratch-surface" tabindex="0" role="button" aria-label="刮开一张七夕心意签，按回车键可揭晓"></canvas>
+          </article>
+        </section>
+
+        <div class="ticket__status" aria-live="polite">
+          <div class="progress-copy"><span id="progressText">鹊桥心意，等待艺凡开启</span><strong id="progressCount">0 / 3</strong></div>
+          <div class="progress-track" aria-hidden="true"><span id="progressBar"></span></div>
+        </div>
+
+        <div class="ticket__actions">
+          <button class="icon-button" id="resetTicket" type="button" title="重新刮一次" aria-label="重新刮一次">↻</button>
+        </div>
+
+        <section class="winner" id="winner" hidden aria-live="polite">
+          <img src="assets/guagua-stamp.svg?v=5" alt="" />
+          <div>
+            <p>七夕鹊桥已通</p>
+            <h2>三份心意，全部归艺凡</h2>
+            <span>兑奖方式：见面时抱住呱呱志豪，并出示本页面。</span>
+          </div>
+        </section>
+
+        <footer class="ticket__footer">
+          <span>发行方：最爱呱呱艺凡的呱呱志豪</span>
+          <span>最终解释权归女王大人所有</span>
+        </footer>
+      </section>
+    </main>
+
+    <script src="script.js?v=5"></script>
+  </body>
+</html>
