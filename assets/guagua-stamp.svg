@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-labelledby="title desc">
+  <title id="title">七夕双呱印章</title>
+  <desc id="desc">两个呱字印章由七夕红线相连，落在金色鹊桥之上</desc>
+  <circle cx="120" cy="120" r="112" fill="#faf7ef" stroke="#1b1a19" stroke-width="7"/>
+  <circle cx="120" cy="120" r="98" fill="none" stroke="#b9975b" stroke-width="2.5" stroke-dasharray="2 7" stroke-linecap="round"/>
+
+  <circle cx="120" cy="64" r="28" fill="#eadfc8"/>
+  <path d="M44 58c28-23 51-20 76 9 25-29 48-32 76-9" fill="none" stroke="#7b2029" stroke-width="4" stroke-linecap="round"/>
+  <path d="M120 57c-11-12-26 4 0 21 26-17 11-33 0-21Z" fill="#7b2029"/>
+
+  <path d="M44 79c9-11 20-12 31-2-10-3-18 0-23 8Z" fill="#1b1a19"/>
+  <path d="M165 77c11-10 22-9 31 2l-8 6c-5-8-13-11-23-8Z" fill="#1b1a19"/>
+  <circle cx="53" cy="76" r="1.7" fill="#faf7ef"/>
+  <circle cx="187" cy="76" r="1.7" fill="#faf7ef"/>
+
+  <path d="M31 187Q120 91 209 187" fill="none" stroke="#b9975b" stroke-width="14" stroke-linecap="round"/>
+  <path d="M38 187Q120 108 202 187" fill="none" stroke="#faf7ef" stroke-width="3" stroke-dasharray="4 7" stroke-linecap="round"/>
+
+  <g transform="translate(40 94)">
+    <circle cx="43" cy="50" r="39" fill="#1b1a19" stroke="#1b1a19" stroke-width="4"/>
+    <circle cx="43" cy="50" r="31" fill="none" stroke="#b9975b" stroke-width="2" opacity=".82"/>
+    <text x="43" y="63" text-anchor="middle" fill="#faf7ef" font-size="43" font-weight="800" font-family="STKaiti, KaiTi, serif" letter-spacing="0">呱</text>
+  </g>
+
+  <g transform="translate(114 94)">
+    <path d="M17 14 25 0l18 11L61 0l8 14" fill="#c8aa6a" stroke="#1b1a19" stroke-width="3.5" stroke-linejoin="round"/>
+    <circle cx="43" cy="50" r="39" fill="#faf7ef" stroke="#1b1a19" stroke-width="4"/>
+    <circle cx="43" cy="50" r="31" fill="none" stroke="#b9975b" stroke-width="2" opacity=".9"/>
+    <text x="43" y="63" text-anchor="middle" fill="#1b1a19" font-size="43" font-weight="800" font-family="STKaiti, KaiTi, serif" letter-spacing="0">呱</text>
+  </g>
+
+  <path d="M76 207h88" stroke="#1b1a19" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="67" cy="207" r="3" fill="#7b2029"/>
+  <circle cx="173" cy="207" r="3" fill="#7b2029"/>
+</svg>
